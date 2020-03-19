@@ -11,19 +11,19 @@ using namespace std;
 int main() {
 
 	BarItem Item1;
-	hello.color = 0x0000FF;
- 	hello.name  = "Untitled 1";
-	hello.record = 0.2f;
+	Item1.color = 0x0000FF;
+ 	Item1.name  = "Untitled 1";
+	Item1.record = 0.2f;
 
 	BarItem Item2;
-	hello.color = 0x0000FF;
- 	hello.name  = "Untitled 2";
-	hello.record = 0.5f;
+	Item2.color = 0x0000FF;
+ 	Item2.name  = "Untitled 2";
+	Item2.record = 0.5f;
 
 	BarItem Item3;
-	hello.color = 0x0000FF;
- 	hello.name  = "Untitled 1";
-	hello.record = 0.2f;
+	Item3.color = 0x0000FF;
+ 	Item3.name  = "Untitled 1";
+	Item3.record = 0.2f;
 
 
 	Diagram myDiagram;
