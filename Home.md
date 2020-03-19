@@ -4,7 +4,6 @@ Little example
 --------------
 ```cpp
 #include "core/core.h"
-#include "css_color.h"
 
 using namespace std;
 
@@ -16,12 +15,12 @@ int main() {
 	Item1.record = 0.2f;
 
 	BarItem Item2;
-	Item2.color = 0x0000FF;
+	Item2.color = 0x00FF00;
  	Item2.name  = "Untitled 2";
 	Item2.record = 0.5f;
 
 	BarItem Item3;
-	Item3.color = 0x0000FF;
+	Item3.color = 0xFF0000;
  	Item3.name  = "Untitled 1";
 	Item3.record = 0.2f;
 
