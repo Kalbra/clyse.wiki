@@ -1,6 +1,6 @@
 Function
 --------
-Adds Bar Item to a Diagram
+Adds [Bar Item](https://github.com/Kalbra/clyse/wiki/Bar-Item) to a Diagram
 
 Example
 -------
