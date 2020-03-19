@@ -7,8 +7,6 @@ Example
 ```cpp
 #include "core/core.h"
 
-using namespace std;
-
 int main() {
 
 	BarItem Item1;
