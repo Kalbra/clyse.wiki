@@ -9,10 +9,10 @@ using namespace std;
 
 int main() {
 
-	BarItem Item1;
-	Item1.color = 0x0000FF;
- 	Item1.name  = "Untitled 1";
-	Item1.record = 0.2f;
+	BarItem Item1;                  //Add Item1
+	Item1.color = 0x0000FF;         //Add color 0x0000FF
+ 	Item1.name  = "Untitled 1";     //Add name
+	Item1.record = 0.2f;            //Add value from 0.0f to 1.0f
 
 	BarItem Item2;
 	Item2.color = 0x00FF00;
