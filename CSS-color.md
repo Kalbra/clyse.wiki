@@ -1,6 +1,6 @@
 Function
 --------
-Add CSS standard colors.
+Add CSS standard colors. [See here](https://www.w3schools.com/cssref/css_colors.asp)
 
 Example
 -------
