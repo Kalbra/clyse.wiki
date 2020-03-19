@@ -6,7 +6,7 @@ Example
 -------
 ```cpp
 #include "core/core.h"
-#include "css_color.h"
+#include "css_color.h"                        //Add CSS standard colors
 
 int main() {
 
